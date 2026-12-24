@@ -28,7 +28,8 @@
 | Event | Role | Result |
 |---|---|---|
 | 🏛️ Claw & Shield Hackathon, Tryst (IIT Delhi) | Compliance Tester | 🥈 2nd Place |
-| CodeSprint 2026, UPES Dehradun | Frontend Developer | 🥈 Best Innovation Award |
+| 🏛️ CodeSprint 2026, UPES Dehradun | Frontend Developer | 🥈 Best Innovation Award |
+| 🏛️ Stellar Analytics Hackathon, TechNex (IIT BHU) | Research And Technical Documentation | Top 5 Finalists |
 
 </div>
 
