@@ -44,7 +44,7 @@
 ### 🎯 [PrepWise](https://prepwise-frontend-onno.onrender.com)
 A personalized interview preparation platform that analyzes your eligibility for target companies, identifies skill gaps, generates an adaptive day-wise roadmap, conducts company-specific mock tests, and tracks your daily consistency through streaks and activity monitoring — all in one place.
 **Tech:** React 18 · Node.js · Express.js · MongoDB Atlas · JWT · Recharts
-🔗 [Live Demo](https://prepwise-frontend-onno.onrender.com) · [GitHub Repo](https://github.com/AyushKirtiSingh/PrepWise.git)
+🔗 [Live Demo](https://prepwise-frontend-enxi.onrender.com) · [GitHub Repo](https://github.com/AyushKirtiSingh/PrepWise.git)
 
 ---
 
